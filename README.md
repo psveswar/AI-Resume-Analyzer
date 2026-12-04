@@ -2,6 +2,12 @@
 
 An intelligent Resume Analyzer built using Python, NLP techniques and Streamlit. It analyzes PDF resumes against job descriptions, identifies matching and missing skills, calculates a job match percentage, and provides resume improvement suggestions.
 
+## 🌐 Live Demo
+
+Try the application here:
+
+**[AI Resume Analyzer – Live Website](https://ai-resume-analyzer-udfdn38boct7zqb5g3eomp.streamlit.app/)**
+
 ## 🚀 Features
 
 - Upload resumes in PDF format.
